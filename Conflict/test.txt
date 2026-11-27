@@ -2,8 +2,4 @@ local2
 local
 local
 local4
-
-
-
-
 test
